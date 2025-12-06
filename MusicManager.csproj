@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.0.1</Version>
+    <AllowunsafeBlocks>true</AllowunsafeBlocks>
+    <TargetFrameworks>net472</TargetFrameworks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" PrivateAssets="All" Version="1.0.0-preview.2" />
+    <Reference Include="./bin/Debug/net472/TaleWorlds.*.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MBEasyMod\MBEasyMod.csproj" />
+  </ItemGroup>
+</Project>
